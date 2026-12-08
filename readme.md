@@ -17,7 +17,7 @@ Thursday 9:00 start
 
 #### Tuesday
 - Welcome back and technical check
-  - React version, framework, ts?
+  - React version 19.3, framework is vite, no ts
   - Dev Tools
   - module or commonjs
   - any preference for css?
