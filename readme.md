@@ -4,9 +4,11 @@
 
 #### Toby Dussek - Framework Training
 
+Thursday 9:00 start
+
 * 9:30 start
 * 11:00 coffee
-* 12:30 lunch
+* 12:30 lunch (30 mins Thurs)
 * 3:00 tea
 * 4:30 end
 
@@ -17,6 +19,7 @@
 - Welcome back and technical check
   - React version, framework, ts?
   - Dev Tools
+  - module or commonjs
   - any preference for css?
 - What we can expect to achieve (and how we will know)
 - React and ECMAScript Underlying Concepts
@@ -34,7 +37,7 @@
 
 #### Thursday
 - Architecture, dev and prod
-- Use React on non-react server-side
+- Use React on non-react server-side (c#)
 - IO-bound operations
 - Promises and Observables
 - Where state can live (local, parent, lifting state up...)
