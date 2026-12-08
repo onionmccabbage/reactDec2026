@@ -16,8 +16,8 @@ Thursday 9:00 start
 * https://github.com/onionmccabbage/reactDec2026
 
 #### Tuesday
-- Welcome back and technical check
-  - React version 19.3, framework is vite, no ts
+> Welcome back and technical check
+  > React version 19.3, framework is vite, no ts
   > Dev Tools: using Visual Studio
   > module or commonjs
   > any preference for css: MUI
@@ -26,15 +26,19 @@ Thursday 9:00 start
 > npm Node Package Manager
   > now we also have pnpm, etc. which are faster
 - React and ECMAScript Underlying Concepts
-  - React functions become React elements
+  - React functions become React elements (InitialCap)
   - the automated process of building the DOM 
   - How the browser uses our code
   - events, handlers and propagation/default
   - one thread (to rule them all)
-  - Immutable props and state (compare with immutable html and JS members: labels/memory)
+  > Immutable props and state (compare with immutable html and JS members: labels/memory)
   - Pure functions
   - Browser render cycle and 'time to first...'
   - hooks and escape hatches
+  - state is the immutable data within a component
+    - useState is a hook to change the state of a component
+    - the original component is thrown away, replaced with a new instance of the component (with the new immutable state)
+  - props are the (immutable) attributes of an html tag or of a React component instanced
 - At least one implementation exercise
 - End of day 'homework'....
 

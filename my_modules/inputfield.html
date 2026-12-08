@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- this <input> element is immutable - the value attribute does not change -->
+    <input id="fn" value="Freda" />
+    <!-- this is true for EVERY html tag: the initial attributed remain unchanged (immutable) -->
+    <p id="monitor">watch here</p>
+    <!-- so for example this image has attributes for alt and src -->
+    <img alt="" src="" width="" />
+    <!-- HTML tags may be any case, but we write as all lower in jsx -->
+    <button onclick="showAttribute()">Check</button>
+    <!-- this also applies to React components -->
+    <!-- remember all React tags are CamelCase -->
+    <!-- careful React can have ONE ROOT TAG ONLY!!!!!!!!! -->
+    <!-- we use a fragment to wrap our components
+     NB the fragment is thrown away when we build -->
+    <>
+    <App prop="{1,2,3}">
+        <!-- if anything to do with state is changed, we throw away the App and make a new one -->
+        <CompA prop=""></CompA>
+        <!-- remember - every component ends up as HTML elements -->
+        <CompB></CompB>
+        <CompC>
+            <!-- Only the component which needs to change gets replaced by React
+             This happens if a state or prop is altered -->
+            <CompD></CompD>
+            <CompE></CompE>
+        </CompC>
+
+    </App>
+    <Other></Other>
+    </>
+
+    <script>
+    
+        function showAttribute() {
+            let orig = i.getAttribute('value')
+            let m = document.getElementById('monitor')
+            m.innerHTML = orig
+        }
+        // this is exactly how React will work with DOM elements
+        let i = document.getElementById('fn')
+        i.value = 'Ethel' // this makes the html value point ot a fresh thing in memory
+    </script>
+
+</body>
+
+</html>
