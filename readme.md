@@ -8,7 +8,7 @@ Thursday 9:00 start
 
 * 9:30 start
 * 11:00 coffee
-* 12:30 lunch (30 mins Thurs)
+* 12:10 to 1:10 lunch (30 mins Thurs)
 * 3:00 tea
 * 4:30 end
 
@@ -18,10 +18,13 @@ Thursday 9:00 start
 #### Tuesday
 - Welcome back and technical check
   - React version 19.3, framework is vite, no ts
-  - Dev Tools
-  - module or commonjs
-  - any preference for css?
+  > Dev Tools: using Visual Studio
+  > module or commonjs
+  > any preference for css: MUI
 - What we can expect to achieve (and how we will know)
+> NodeJS: a JavaScript engine underpinning everything we build
+> npm Node Package Manager
+  > now we also have pnpm, etc. which are faster
 - React and ECMAScript Underlying Concepts
   - React functions become React elements
   - the automated process of building the DOM 
