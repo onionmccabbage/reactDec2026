@@ -16,14 +16,16 @@
 #### Tuesday
 - Welcome back and technical check
   - React version, framework, ts?
+  - Dev Tools
+  - any preference for css?
 - What we can expect to achieve (and how we will know)
 - React and ECMAScript Underlying Concepts
   - React functions become React elements
   - the automated process of building the DOM 
   - How the browser uses our code
-  - events
+  - events, handlers and propagation/default
   - one thread (to rule them all)
-  - Immutable state (compare with immutable JS members: labels/memory)
+  - Immutable props and state (compare with immutable html and JS members: labels/memory)
   - Pure functions
   - Browser render cycle and 'time to first...'
   - hooks and escape hatches
@@ -31,7 +33,8 @@
 - End of day 'homework'....
 
 #### Thursday
-- Architecture
+- Architecture, dev and prod
+- Use React on non-react server-side
 - IO-bound operations
 - Promises and Observables
 - Where state can live (local, parent, lifting state up...)
@@ -40,5 +43,6 @@
 - End of day 'homework'....
 
 #### Monday
+- routing
 - At least one implementation exercise
 - end of course feedback

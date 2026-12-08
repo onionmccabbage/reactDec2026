@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="fn" value="Freda" />
+    <p id="monitor">watch here</p>
+    <button onclick="showAttribute()">Check</button>
+<script>
+    function showAttribute(){
+        let orig = i.getAttribute('value')
+        let m = document.getElementById('monitor')
+        m.innerHTML = orig
+    }
+    let i = document.getElementById('fn')
+    i.value = 'Ethel'
+</script>
+
+</body>
+</html>
