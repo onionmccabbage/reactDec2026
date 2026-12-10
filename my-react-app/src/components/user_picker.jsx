@@ -5,7 +5,9 @@ function UserPicker(props) {
     // set up the initial state
     // the state may be a simple single value or an object
     const [currentUser, setCurrentUser] = useState(props.defaultUser['fn'])
-
+    // see what the 'props' are
+    console.log(props)
+    // all event handlers will automatically receive the event object
     function handleChange(event){
         setCurrentUser(event.target.value)
     }
@@ -14,6 +16,11 @@ function UserPicker(props) {
         <>
         <section>
             <p>Current User: {currentUser}</p>
+
+            <select onChange={e=> setUserCategory(e.target.value)}></select>
+            <select onChange={e=> setUserCategory(e.target.value)}></select>
+
+            {/* NB we don;t explicitly pass th evalue of 'e' (the event) */}
             <select onChange={handleChange}>
                 <option>Ethel</option>
                 <option>Floella</option>
@@ -21,8 +28,9 @@ function UserPicker(props) {
                 <option>Hooly</option>
             </select>
             <hr/>
-            <pre>{currentUser | json}</pre>
-            <p>{props['fn']} age {props['age']}</p>
+            {/* we may grab object members using dot notation or [] */}
+            <pre>{props.defaultUser.fn}</pre>
+            <p>{props.defaultUser['fn']} age {props.defaultUser['age']}</p>
         </section>
         </>
     )

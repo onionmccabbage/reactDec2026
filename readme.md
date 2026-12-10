@@ -29,21 +29,27 @@ Thursday 9:00 start
   - React functions become React elements (InitialCap)
   - the automated process of building the DOM 
   - How the browser uses our code
-  - events, handlers and propagation/default
-  - one thread (to rule them all)
   > Immutable props and state (compare with immutable html and JS members: labels/memory)
-  - Pure functions
-  - Browser render cycle and 'time to first...'
-  - hooks and escape hatches
   - state is the immutable data within a component
     - useState is a hook to change the state of a component
     - the original component is thrown away, replaced with a new instance of the component (with the new immutable state)
   - props are the (immutable) attributes of an html tag or of a React component instanced
-- At least one implementation exercise
-- End of day 'homework'....
+> At least one implementation exercise
+- End of day 'homework'
+  - build another component for your app. include useState and props
 
 #### Thursday
+> oops: there is no JSON pipe in React!!!
+> see the solution to accessing props in a page 
+> nothing happens until an event occurs: user events or system events
+- do you use <form> ?
+
+- events, handlers and propagation/default
+- one thread (to rule them all)
 - Architecture, dev and prod
+- Pure functions
+- Browser render cycle and 'time to first...'
+- hooks and escape hatches
 - Use React on non-react server-side (c#)
 - IO-bound operations
 - Promises and Observables

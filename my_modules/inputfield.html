@@ -16,34 +16,54 @@
     <img alt="" src="" width="" />
     <!-- HTML tags may be any case, but we write as all lower in jsx -->
     <button onclick="showAttribute()">Check</button>
+    <!-- we may pass the event object -->
+    <div>
+        <p>div</p>
+        <article onclick="handleEvent()" id="art">
+            article
+            <section onclick="handleEvent()" id="sec">
+                section
+                <!-- any event here will propagate to all parent elements -->
+                <aside onclick="handleEvent()" id="asi">
+                    aside
+                    <button onclick="handleEvent()" id="but">event</button>
+                </aside>
+            </section>
+        </article>
+    </div>
     <!-- this also applies to React components -->
     <!-- remember all React tags are CamelCase -->
     <!-- careful React can have ONE ROOT TAG ONLY!!!!!!!!! -->
     <!-- we use a fragment to wrap our components
      NB the fragment is thrown away when we build -->
     <>
-    <App prop="{1,2,3}">
-        <!-- if anything to do with state is changed, we throw away the App and make a new one -->
-        <CompA prop=""></CompA>
-        <!-- remember - every component ends up as HTML elements -->
-        <CompB></CompB>
-        <CompC>
-            <!-- Only the component which needs to change gets replaced by React
+        <App prop="{1,2,3}">
+            <!-- if anything to do with state is changed, we throw away the App and make a new one -->
+            <CompA prop=""></CompA>
+            <!-- remember - every component ends up as HTML elements -->
+            <CompB></CompB>
+            <CompC>
+                <!-- Only the component which needs to change gets replaced by React
              This happens if a state or prop is altered -->
-            <CompD></CompD>
-            <CompE></CompE>
-        </CompC>
+                <CompD></CompD>
+                <CompE></CompE>
+            </CompC>
 
-    </App>
-    <Other></Other>
+        </App>
+        <Other></Other>
     </>
 
     <script>
-    
         function showAttribute() {
             let orig = i.getAttribute('value')
             let m = document.getElementById('monitor')
             m.innerHTML = orig
+        }
+        function handleEvent() {
+            // the evvent comes from event.target
+            event.stopPropagation() // this prevents the event from reaching parent elements
+            console.log(event.target.id)
+            console.log(event.currentTarget.id)
         }
         // this is exactly how React will work with DOM elements
         let i = document.getElementById('fn')
