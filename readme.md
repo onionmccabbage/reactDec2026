@@ -42,16 +42,18 @@ Thursday 9:00 start
 > oops: there is no JSON pipe in React!!!
 > see the solution to accessing props in a page 
 > nothing happens until an event occurs: user events or system events
-- do you use <form> ?
-
-- events, handlers and propagation/default
-- one thread (to rule them all)
+> we may prevent the default behaviour of  <form> submit
+> events, handlers and propagation/default
+> one thread (to rule them all)
 - Architecture, dev and prod
-- Pure functions
+> Pure functions
 - Browser render cycle and 'time to first...'
-- hooks and escape hatches
+> hooks and escape hatches
+  - useEffect is for impure function (cannot predict the outcome)
+  - such as get remote data (using fetch)
+  - best to use a dependency array [nnnn, mmmm]
 - Use React on non-react server-side (c#)
-- IO-bound operations
+> IO-bound operations  ( these may slow operations somewhat )
 - Promises and Observables
 - Where state can live (local, parent, lifting state up...)
 - implementing state, props, hooks, maybe reducers
