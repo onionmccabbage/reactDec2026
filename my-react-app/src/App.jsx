@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import './App.css'
 import UserPicker from './components/user_picker.jsx'
-
+import Losses from './components/losses_component.jsx'
 function App() {
   const [count, setCount] = useState(0)
   const def_user = {'fn':'Oenid', 'age':42}
@@ -10,6 +10,9 @@ function App() {
   return (
     <>
       <header><h3>React with Vite</h3></header>
+      <section>
+        <Losses />
+      </section>
       <section>
         {/* we may choose to pass all props in a single object */}
         <UserPicker defaultUser={def_user}></UserPicker>

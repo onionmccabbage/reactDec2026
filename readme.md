@@ -47,20 +47,24 @@ Thursday 9:00 start
 > one thread (to rule them all)
 - Architecture, dev and prod
 > Pure functions
-- Browser render cycle and 'time to first...'
 > hooks and escape hatches
   - useEffect is for impure function (cannot predict the outcome)
-  - such as get remote data (using fetch)
+  > such as get remote data (using fetch)
   - best to use a dependency array [nnnn, mmmm]
 - Use React on non-react server-side (c#)
 > IO-bound operations  ( these may slow operations somewhat )
-- Promises and Observables
-- Where state can live (local, parent, lifting state up...)
-- implementing state, props, hooks, maybe reducers
+> Promises and Observables
+> Where state can live (local, parent, lifting state up...)
+> implementing state, props, hooks, maybe reducers
 - At least one implementation exercise
 - End of day 'homework'....
 
 #### Monday
+- can we show the working russian data
+- consider map, filter, push and reduce (all on arrays)
+- Browser render cycle and 'time to first...'
+- can we make the russian data from an object to an array
 - routing
+- as much hands on as possible
 - At least one implementation exercise
 - end of course feedback
