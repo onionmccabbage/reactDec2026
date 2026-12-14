@@ -48,7 +48,8 @@ export default function ToDos() {
     return (
         <>
             {/* <button onClick={() => getTodos()}>Go</button> */}
-            <button onClick={() => setFetchCount(1)}>Go</button>
+            <button onClick={() => setFetchCount(fetchCount+1)}>Go</button>
+            <div>{fetchCount}</div>
             {/* render the ListItems component */}
             <ListItems todos={todos}></ListItems>
             {/* <ul>    {todos.map((todo) => (<li key={todo.id}>{todo.title}</li>))}</ul> */}

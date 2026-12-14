@@ -3,6 +3,7 @@ import './App.css'
 import UserPicker from './components/user_picker.jsx'
 import RussianLosses from './components/k_russ.jsx'
 import ToDos from './components/todos.jsx'
+import Billionairs from './components/billionairs.jsx'
 function App() {
   const [count, setCount] = useState(0)
   const def_user = {'fn':'Oenid', 'age':42}
@@ -11,6 +12,9 @@ function App() {
   return (
     <>
       <header><h3>React with Vite</h3></header>
+      <section>
+        <Billionairs></Billionairs>
+      </section>
       <section>
         <ToDos></ToDos>
       </section>
