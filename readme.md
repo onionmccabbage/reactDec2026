@@ -21,22 +21,21 @@ Thursday 9:00 start
   > Dev Tools: using Visual Studio
   > module or commonjs
   > any preference for css: MUI
-- What we can expect to achieve (and how we will know)
 > NodeJS: a JavaScript engine underpinning everything we build
 > npm Node Package Manager
   > now we also have pnpm, etc. which are faster
 - React and ECMAScript Underlying Concepts
   - React functions become React elements (InitialCap)
-  - the automated process of building the DOM 
+  > the automated process of building the DOM 
   - How the browser uses our code
   > Immutable props and state (compare with immutable html and JS members: labels/memory)
-  - state is the immutable data within a component
-    - useState is a hook to change the state of a component
-    - the original component is thrown away, replaced with a new instance of the component (with the new immutable state)
-  - props are the (immutable) attributes of an html tag or of a React component instanced
+  > state is the immutable data within a component
+    > useState is a hook to change the state of a component
+    > the original component is thrown away, replaced with a new instance of the component (with the new immutable state)
+  > props are the (immutable) attributes of an html tag or of a React component instanced
 > At least one implementation exercise
-- End of day 'homework'
-  - build another component for your app. include useState and props
+> End of day 'homework'
+  > build another component for your app. include useState and props
 
 #### Thursday
 > oops: there is no JSON pipe in React!!!
@@ -51,19 +50,20 @@ Thursday 9:00 start
   - useEffect is for impure function (cannot predict the outcome)
   > such as get remote data (using fetch)
   - best to use a dependency array [nnnn, mmmm]
-- Use React on non-react server-side (c#)
+> Use React on non-react server-side (c#)
 > IO-bound operations  ( these may slow operations somewhat )
 > Promises and Observables
 > Where state can live (local, parent, lifting state up...)
 > implementing state, props, hooks, maybe reducers
-- At least one implementation exercise
-- End of day 'homework'....
+> At least one implementation exercise
+> End of day 'homework'....
 
 #### Monday
-- can we show the working russian data
+- show the working russian data (problem of data being objects not array)
+- can we make the russian data from an object to an array
+- importance of index in repeated renders
 - consider map, filter, push and reduce (all on arrays)
 - Browser render cycle and 'time to first...'
-- can we make the russian data from an object to an array
 - routing
 - as much hands on as possible
 - At least one implementation exercise
