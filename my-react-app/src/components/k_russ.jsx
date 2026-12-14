@@ -12,7 +12,7 @@ export default function RussianLosses() {
             if (!response.ok) {
                 throw new Error(`HTTP ${response.status}`);
             }
-
+            
             const data = await response.json();
 
             console.log(data);
@@ -28,14 +28,14 @@ export default function RussianLosses() {
     let statsArray = [] // start with an empty array
     function makeArrayFromObjects() {
         // make the stats objects into an array
+        let id_counter = 0
         for (const [k, v] of Object.entries(russianLosses.data.stats)) {
-            statsArray.push(`${k}: ${v}`)
+            statsArray.push({n:`${k}: ${v}`, id:id_counter})
             console.log(`stat: ${k} is ${v}`)
+            id_counter += 1
         }
-        // put each stat into a list item
-        const listItems = statsArray.map(stat =>
-            <li>{stat}</li>
-        );
+        // put each stat into a list item. Also include an ID
+        const listItems = statsArray.map(   stat => <li key={stat.id}>{stat.n}</li>   );
         return listItems
     }
 

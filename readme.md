@@ -8,7 +8,7 @@ Thursday 9:00 start
 
 * 9:30 start
 * 11:00 coffee
-* 12:10 to 1:10 lunch (30 mins Thurs)
+* 12:30 to 1:30 lunch
 * 3:00 tea
 * 4:30 end
 
@@ -59,8 +59,8 @@ Thursday 9:00 start
 > End of day 'homework'....
 
 #### Monday
-- show the working russian data (problem of data being objects not array)
-- can we make the russian data from an object to an array
+> show the working russian data (problem of data being objects not array)
+> can we make the russian data from an object to an array
 - importance of index in repeated renders
 - consider map, filter, push and reduce (all on arrays)
 - Browser render cycle and 'time to first...'
