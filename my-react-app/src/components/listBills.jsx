@@ -9,6 +9,6 @@ export default function ListBills(props) { // by convention we call this props
         )
     }
     return (
-        <ul>{allBills()}</ul>
+        <ol>{allBills()}</ol>
     )
 }
