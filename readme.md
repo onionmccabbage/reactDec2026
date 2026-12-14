@@ -61,10 +61,11 @@ Thursday 9:00 start
 #### Monday
 > show the working russian data (problem of data being objects not array)
 > can we make the russian data from an object to an array
-- importance of index in repeated renders
-- consider map, filter, push and reduce (all on arrays)
-- Browser render cycle and 'time to first...'
-- routing
-- as much hands on as possible
-- At least one implementation exercise
-- end of course feedback
+> importance of index in repeated renders
+> consider map, filter, push and reduce (all on arrays)
+> Browser render cycle and 'time to first...'
+> routing
+> as much hands on as possible
+> At least one implementation exercise
+- fix the reduce example
+> end of course feedback
